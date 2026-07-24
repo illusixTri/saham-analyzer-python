@@ -1,0 +1,5 @@
+data:
+  cache_dir: "data/cache"
+  timezone: "Asia/Jakarta"
+  benchmark: "^JKSE"
+  min_history_days: 250
